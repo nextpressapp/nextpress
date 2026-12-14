@@ -4283,10 +4283,10 @@ node-exports-info@^1.6.0:
     object.entries "^1.1.9"
     semver "^6.3.1"
 
-nodemailer@^10.6.4:
-  version "10.6.6"
-  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-10.6.6.tgz#722ea77c6903033ee3ae9e87a9567408dd9e5791"
-  integrity sha512-ExGtgSByaI7csV6iLLlyFGMRo8c9xvVR+p8zvnguI4/ndjIHpAiSlA3mK7G6GGzl6IkCUvdt2ibUnf4SBDOHoA==
+nodemailer@^10.6.5:
+  version "10.6.7"
+  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-10.6.7.tgz#4de09c5fde88a1540167b929a14cf4f06f7fbd14"
+  integrity sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ==
 
 object-assign@^4.1.1:
   version "4.1.1"
