@@ -1,4 +1,4 @@
-FROM postgres:latest@sha256:d11f64f5fe04413b7d4bf43d18aca59096bc6150926f310ee2b2dea9cfea8ba3
+FROM postgres:latest@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6
 
 RUN cd /var/lib/postgresql/ && \
     openssl req -new -text -passout pass:abcd -subj /CN=localhost -out server.req -keyout privkey.pem && \
