@@ -1178,10 +1178,10 @@
   resolved "https://registry.yarnpkg.com/@pkgr/core/-/core-0.3.6.tgz#3569708bd4be4d8870ba32bf1c456dac81600d97"
   integrity sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==
 
-"@prettier/plugin-oxc@0.2.4":
-  version "0.2.4"
-  resolved "https://registry.yarnpkg.com/@prettier/plugin-oxc/-/plugin-oxc-0.2.4.tgz#b6a309d4a9ad1af2e049a3a110af9b7d47029d36"
-  integrity sha512-XiXCHZIJ/Xrrc40rQAjXzNcCig8piVImL0tBvakuHGWGqSN7c+hA7Dli79ZbIwOeeSG+8gT6JRZr2hMQAuP+jA==
+"@prettier/plugin-oxc@0.2.5":
+  version "0.2.5"
+  resolved "https://registry.yarnpkg.com/@prettier/plugin-oxc/-/plugin-oxc-0.2.5.tgz#fae484ff56a09b970a03ccb833bc7c952eeedc2e"
+  integrity sha512-JRrlbge1UbdPCMkBcVlt1Q80GN/OqisA59I+rYHR5MrTjUnmw4M37yxQWbE//vox+p7GoXApU+DV2SetlrgKHQ==
   dependencies:
     oxc-parser "0.158.0"
 
@@ -4284,10 +4284,10 @@ node-exports-info@^1.6.0:
     object.entries "^1.1.9"
     semver "^6.3.1"
 
-nodemailer@^10.6.6:
-  version "10.6.7"
-  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-10.6.7.tgz#4de09c5fde88a1540167b929a14cf4f06f7fbd14"
-  integrity sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ==
+nodemailer@^10.6.7:
+  version "10.6.8"
+  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-10.6.8.tgz#5f6f44b9ebd55496126bd82fa7ad4f4e912eb92e"
+  integrity sha512-Z4WeCSM29G73P3h4ootS2M78AmFIqj5Th4mPT4oiJCZQr+UARQjS41qrqVGvdnt6roD341TXliqT0tuqD1Gg1A==
 
 object-assign@^4.1.1:
   version "4.1.1"
@@ -4611,12 +4611,7 @@ prettier-plugin-tailwindcss@0.8.1:
   resolved "https://registry.yarnpkg.com/prettier-plugin-tailwindcss/-/prettier-plugin-tailwindcss-0.8.1.tgz#bb30f2794dbaa2ef0d36e39ebc258c8c03d8f0c3"
   integrity sha512-iaFMYqDsE4ffdDkn5qup0j5f2aCEBFZrdrZnvu9QKTlWx/iGPeQ4HHu7b7fCPMxeo9nwQBiOAh2nSypdFYWJkw==
 
-prettier@3.10.2:
-  version "3.10.2"
-  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
-  integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
-
-prettier@^3.5.3:
+prettier@3.10.3, prettier@^3.5.3:
   version "3.10.3"
   resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.3.tgz#8f1122175905f7538bb46dd98520d4c256a97431"
   integrity sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==
