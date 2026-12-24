@@ -151,43 +151,43 @@
     "@babel/helper-string-parser" "^8.1.8"
     "@babel/helper-validator-identifier" "^8.1.8"
 
-"@better-auth/core@1.7.31":
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/@better-auth/core/-/core-1.7.31.tgz#6b80d673944da5c44540c1d8460ffed2eeb81c58"
-  integrity sha512-CaviFqhCgLB4gBqxFMwE41nxh1AULmtCaddDyZsppAGMm0NDYiLVIQNoLpN80X8qO9CfXheEZth4t1PCX0LAVg==
+"@better-auth/core@1.7.32":
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/@better-auth/core/-/core-1.7.32.tgz#dafad12880b43005b14aa6a4b9f804526a56e68a"
+  integrity sha512-1aEr9VCeYOO1ol1ckz+PKGgCaF5sNiKqfoiEKJ0eXKuYFTQOo+J06v9vxyL0FwG/eR3enSnbtxJyY5ptH+YiCw==
   dependencies:
     "@standard-schema/spec" "^1.1.0"
     zod "^4.6.6"
 
-"@better-auth/drizzle-adapter@1.7.31":
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/@better-auth/drizzle-adapter/-/drizzle-adapter-1.7.31.tgz#e0f189e2563f147f78ffd7463f1a280f9711da79"
-  integrity sha512-UyqcnIVP2lFqMxKsCJBjs0KWYiVhXu7pF6iYBHdVgn2r5ID9CizpOhf5IciMncph+rGkLrl/w33wNPWiLaSxwg==
+"@better-auth/drizzle-adapter@1.7.32":
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/@better-auth/drizzle-adapter/-/drizzle-adapter-1.7.32.tgz#b6cab3abac833c557b1996055a34a74338e7b659"
+  integrity sha512-BhZw9Vhxgup3wkpVuRa0QU/3L+HzcukNw01dvIfg5rThd2WgcEEtNnwIPYet+6F+quAQSLg1d9NcnzpEtfOmwg==
 
-"@better-auth/kysely-adapter@1.7.31":
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/@better-auth/kysely-adapter/-/kysely-adapter-1.7.31.tgz#b8b5790200a5d021754361d0199170494a3197dc"
-  integrity sha512-n4W1oA5781PsQ4bIn2GFDENYDRUVIG4J31NGiQzYUvsWRhoobFXyJD6y1/KcIi0GYPp+9DTSfYJATavTawgATw==
+"@better-auth/kysely-adapter@1.7.32":
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/@better-auth/kysely-adapter/-/kysely-adapter-1.7.32.tgz#93b8e2ec25a7be9cdeae8ce1108e8dbccae32c0b"
+  integrity sha512-TJSFIn8XjJMEGHjkt5/N3J5O0ecvPZgc7u/5tWUe24ocRVEke/6Bcb5l+2XHczNhmaNo+XXIrNMMA6uEfvz7yA==
 
-"@better-auth/memory-adapter@1.7.31":
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/@better-auth/memory-adapter/-/memory-adapter-1.7.31.tgz#4a2134e80910c06e8978447c53836b9e46dbcec9"
-  integrity sha512-G21P3oW3WPKsPnA+gMWWWuRTUYPuq/gG6R2/ih24I0dJuXQ3Gy6MRG5N4owez2zEMXcHPBuFo8Ci9Ij8ltwgKA==
+"@better-auth/memory-adapter@1.7.32":
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/@better-auth/memory-adapter/-/memory-adapter-1.7.32.tgz#fe367ed6d1007d68d1529cf0d6fbd75207d9c5d4"
+  integrity sha512-pYJ7r5xkwH27cukjw+k7QXha4P4c/kJyQF/3v6xqrl/0tjtZBHFrLY1XuY+vxdVJVozt3tPeSpn1aytbB9pang==
 
-"@better-auth/mongo-adapter@1.7.31":
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/@better-auth/mongo-adapter/-/mongo-adapter-1.7.31.tgz#6d0a4f9b3c21598ce465ed5bb05c4f0c5770d938"
-  integrity sha512-n+/2quaeF/4Y6Zl9ydxnZ9IShBafnZxjYJ+FJTvd6IF6L8ZWB7NJoomc5gjdglYqunNEjRoKScPSyCZ4DJLlwg==
+"@better-auth/mongo-adapter@1.7.32":
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/@better-auth/mongo-adapter/-/mongo-adapter-1.7.32.tgz#24afa1ad4bcb6812a3f6dfef2b392f4d80897a80"
+  integrity sha512-eBPNJbN/ymgYJLixUKy28C79FohWMdtxhDuGsOswZ+2Y/FI9SyI49oEN1HHjnLWzebr83j6gKgoJhw4olaR+rQ==
 
-"@better-auth/prisma-adapter@1.7.31":
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/@better-auth/prisma-adapter/-/prisma-adapter-1.7.31.tgz#307234960b57f374d1cc28678a1e8521f8337834"
-  integrity sha512-1t5hg4R6ALmtk905vUSdW/L/scPONvFDpZ+Cq5TEIhNu3U/FGlhfD5TSOdD+IoYuRr9pSr7FgEKbllLbg/q3OQ==
+"@better-auth/prisma-adapter@1.7.32":
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/@better-auth/prisma-adapter/-/prisma-adapter-1.7.32.tgz#efc3080ebefac6dbbb6c32525a5bce43782038cd"
+  integrity sha512-aG64RlRJ+kkfeRcYq7MGbf7k6bSrdcfMx9U0bWeoDHPygHdDKdgflyp/7OavjN+N4dcVwoi26QVQl4ENPKDQSw==
 
-"@better-auth/telemetry@1.7.31":
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/@better-auth/telemetry/-/telemetry-1.7.31.tgz#cbecfe3762e39249ebec2d93e444683646f5abd5"
-  integrity sha512-FF3sZjJpBwfU7WQTHpfuvFLALz1Z3H6jvH+heqkwXWQQ8EoLDxJ6Xcw1hyeOkQ4skhvTfqWAMq34CZOQqG0WRQ==
+"@better-auth/telemetry@1.7.32":
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/@better-auth/telemetry/-/telemetry-1.7.32.tgz#7930040db0ec3465c5a29590bc31024e35fe66a4"
+  integrity sha512-CfoKEPAZ++WlSfYhpzYbJEA6XK7P7amaMktMXLF3w6mnFotYiCC/Muy+VclBm0zg48dRmZKe9D0z4XBsab3fxA==
 
 "@better-auth/utils@0.5.3", "@better-auth/utils@^0.5.0":
   version "0.5.3"
@@ -1835,7 +1835,7 @@
   resolved "https://registry.yarnpkg.com/@tiptap/core/-/core-3.35.3.tgz#6cf806d9de9a09320cd4810fb3b0c31f634c080e"
   integrity sha512-19yPUOZOP9lw3Jyok97qTHFM4mFgan7RoNmT8HXo4aPiH66opOzTSPDMwKhCkUBnDuS5/GEH9kjD8E8AFThXRQ==
 
-"@tiptap/extension-blockquote@3.35.3", "@tiptap/extension-blockquote@^3.35.2":
+"@tiptap/extension-blockquote@3.35.3", "@tiptap/extension-blockquote@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-blockquote/-/extension-blockquote-3.35.3.tgz#534384d25db67948daf3499ec0115fd6e81f0c75"
   integrity sha512-qkdphFSgYENgiBF1o8YQ514b70v7Dj5DC7eZXInnkxORl76iKBc0Oz2/Hqj3JfLsAJR1dqwVRAwo/s5j6P26LA==
@@ -1852,12 +1852,12 @@
   dependencies:
     "@floating-ui/dom" "^1.0.0"
 
-"@tiptap/extension-bullet-list@3.35.3", "@tiptap/extension-bullet-list@^3.35.2":
+"@tiptap/extension-bullet-list@3.35.3", "@tiptap/extension-bullet-list@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-bullet-list/-/extension-bullet-list-3.35.3.tgz#7507b34fd130bbfacc63bb2b7f4f1642b1a7b473"
   integrity sha512-BAFJVagHT/SOLi/7qWQCpS6urOD3+ZvccKVOZ7YEBD9bmYE8MqtRDCu274J/WefTxHtiM1NzmHICnA/OFyFevg==
 
-"@tiptap/extension-code-block-lowlight@^3.35.2":
+"@tiptap/extension-code-block-lowlight@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-code-block-lowlight/-/extension-code-block-lowlight-3.35.3.tgz#e7f45ec97d5c3c71d81e2c1687bf7ce278f70072"
   integrity sha512-VKBeLw9Jhc/Ve3PhA8952v4Mdw7xPeH+qoDG1IUZpb1DbTOVP5DgjQBkFOv+wgkxAQTyMGwFqqL0xUZ2uHHddQ==
@@ -1897,12 +1897,12 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extension-hard-break/-/extension-hard-break-3.35.3.tgz#d2be313cb20e94b193e7b42ed77537e0fb8be998"
   integrity sha512-P/v1e305qLrpDjMlT+p3SiapSfC4Kf9cdvytga+du5IE6QNNu1BvpYCjoPzn2+a/nbOIsGMGWLRA9ccTw1FKLQ==
 
-"@tiptap/extension-heading@3.35.3", "@tiptap/extension-heading@^3.35.2":
+"@tiptap/extension-heading@3.35.3", "@tiptap/extension-heading@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-heading/-/extension-heading-3.35.3.tgz#be0848081a2b7d068d374f3a8135025f366c67a5"
   integrity sha512-Uxnnt2k0yDU+n7t7Ir9ph3qqFmEIAskJTwNc4e4iB3RjxRMuv+Jcc304YIZW8LXXT68v78VA9uq94qKK1QpEAw==
 
-"@tiptap/extension-horizontal-rule@3.35.3", "@tiptap/extension-horizontal-rule@^3.35.2":
+"@tiptap/extension-horizontal-rule@3.35.3", "@tiptap/extension-horizontal-rule@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-horizontal-rule/-/extension-horizontal-rule-3.35.3.tgz#469dce5e0b4fc90abdc518d6427a0b8eaecf0f9d"
   integrity sha512-UVbduWvA3tqhu/fQqHrfEG8VrC9YxhKXj5tZjHM/hxhL2kCNEajP3l25KW5BL80Tb3JK5wf+83Jtv9zWGo2BjA==
@@ -1912,7 +1912,7 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extension-italic/-/extension-italic-3.35.3.tgz#668eb0aff9fad9e6cb4c3a05fbf51552c223d235"
   integrity sha512-22dQ/mK6wa81lICPfJnd8XRXjZUix+uZDrOo7B6eg3G9enuPbwEhXVvKr97vcN25Fqa1XitV6L4KgpMnEsKkXQ==
 
-"@tiptap/extension-link@3.35.3", "@tiptap/extension-link@^3.35.2":
+"@tiptap/extension-link@3.35.3", "@tiptap/extension-link@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-link/-/extension-link-3.35.3.tgz#2b839648b094bdf5a1a5998cafd74c96bcd4e493"
   integrity sha512-Yb9l2EqH0Mu475m/bvnUVBWXo/ZQrmi3ZAco0jAOlVflwZ03/XHIQs3i5n43UUufuYSAyiiKdYDYy02tiQ0JoQ==
@@ -1934,7 +1934,7 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extension-list/-/extension-list-3.35.3.tgz#a0bd765711503624e6b295a35b6d8f95050a50a4"
   integrity sha512-+RbNb7rUN6lPBQSudFlTlCjr+uY0aWF37mnCRBQ6hKmHW/k5zUZzXmOBOu/nPnSUSpJyMVR6aHBkBC0tU6E6PA==
 
-"@tiptap/extension-ordered-list@3.35.3", "@tiptap/extension-ordered-list@^3.35.2":
+"@tiptap/extension-ordered-list@3.35.3", "@tiptap/extension-ordered-list@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-ordered-list/-/extension-ordered-list-3.35.3.tgz#a58c291ed6248c286f44c2b756518a05bbd63234"
   integrity sha512-GPU2HCYJgH+HwcMwX2AVMlKwZQi9tmT8HGI0kohAcF3rEDX0mKOSQX0MWGljJDyYV9YFpw/hYD77Zjof62DqDg==
@@ -1944,7 +1944,7 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extension-paragraph/-/extension-paragraph-3.35.3.tgz#324da982a285efe0f48f8d0f604392bd5e80d2f3"
   integrity sha512-k1WtcSDCNqnSI2ceuIaXdnQqirQ/My4bajCfynVKL1Jpjr4Tm0Wk/C9+ul7yQeolcr1nYJRAXp3Dyh9q3HX8Ew==
 
-"@tiptap/extension-placeholder@^3.35.2":
+"@tiptap/extension-placeholder@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-placeholder/-/extension-placeholder-3.35.3.tgz#708e9109d544a411c0695dbfa25703faed8994f0"
   integrity sha512-Z1o5/WH5OqG77nnOI0XE388nMYiAmmnXCLKy9j8VNyPdAL1T+YKZSSA2GT+orRtzr0B8ArytFiw3bFuCUO+Dig==
@@ -1954,7 +1954,7 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extension-strike/-/extension-strike-3.35.3.tgz#2a6590719a6c13ca03286224971bce02832aab3a"
   integrity sha512-w+sAF+0DKTTYpigcSysjCeZ6/aw6RLexIybp9NUJg/hKugOU5Xb05ZpeUyFCWl1OkZICsqkTPPnL/kTmNtKhnA==
 
-"@tiptap/extension-text-align@^3.35.2":
+"@tiptap/extension-text-align@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-text-align/-/extension-text-align-3.35.3.tgz#6c7a988b5f2b5faceb87e53341a2263ce3e0cde5"
   integrity sha512-52DIubjvadA9JSutprLkCTA1fzWv8291ANCkJpichsan7e28oe9244ptCVG2bjx0OdqUNF+3NToLlueqUiVkag==
@@ -1964,7 +1964,7 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extension-text/-/extension-text-3.35.3.tgz#c8f8e2381b458e734ffd0216144d3d7d988145bd"
   integrity sha512-WpF8yYta1vI1S7EooFEbfh1A+OMmxfnLBogVOg0oMpvdF7joxikUb0RdMQ7A20tiFTERvzdhPx9irPXMSFvr6g==
 
-"@tiptap/extension-underline@3.35.3", "@tiptap/extension-underline@^3.35.2":
+"@tiptap/extension-underline@3.35.3", "@tiptap/extension-underline@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/extension-underline/-/extension-underline-3.35.3.tgz#696526d161ac8ac3fb1e702f78d213dbd5f83a33"
   integrity sha512-1lP5TZil1Kbf4PmHYFKgKdCt0HguHUxaDtOot7IFJp5SY1iuyVowuamvx2EwAdSU+QYt3AzW6xK8JmaDFYPCMg==
@@ -1974,7 +1974,7 @@
   resolved "https://registry.yarnpkg.com/@tiptap/extensions/-/extensions-3.35.3.tgz#86b40ad97647f11c8e3d3fb2da833230048ca30b"
   integrity sha512-BE1WnssGBAmpRmJjsigauAImV29TQu8Fm9ovZrQv9MFLCg894Tefc7kPanhCvHfKm/gAP1ulHh7erynynCYgsw==
 
-"@tiptap/html@^3.35.2":
+"@tiptap/html@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/html/-/html-3.35.3.tgz#dfac533be4a7b8d18de801e9fa8e73e7f1c058c8"
   integrity sha512-4LFyudVYlhFUub5fCcSACo/i9WQaeVe2FujEOxlCk6SWTO/Phx2jvhNQCSicNs6H8pUrPE0oGGj8RLR2IVew6Q==
@@ -1998,7 +1998,7 @@
     prosemirror-transform "^1.12.2"
     prosemirror-view "^1.42.6"
 
-"@tiptap/react@^3.35.2":
+"@tiptap/react@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/react/-/react-3.35.3.tgz#e85accc10364174b9448c9d43047b5382f5fde8a"
   integrity sha512-PQ8bCpfEddvU9rbJG24N9Pr0ijOV8vsh2Qm2qvOSO9Ppn8DxWrmLzCNI5HqYVv/anjPrOQZ5cCbnwHs7XTsbdA==
@@ -2010,7 +2010,7 @@
     "@tiptap/extension-bubble-menu" "3.35.3"
     "@tiptap/extension-floating-menu" "3.35.3"
 
-"@tiptap/starter-kit@^3.35.2":
+"@tiptap/starter-kit@^3.35.3":
   version "3.35.3"
   resolved "https://registry.yarnpkg.com/@tiptap/starter-kit/-/starter-kit-3.35.3.tgz#2a8e3d9cde75171951cfca8c25318ea00413b77e"
   integrity sha512-0cd72+ObEXmJHpnbuEuS76YGz208gIjT95jL/LjlkhV/YH4snWYBIbaM1RVCNjOz7oHGnQ+T4vYnt5iZE3XlWA==
@@ -2514,18 +2514,18 @@ balanced-match@^4.0.2:
   resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-4.0.4.tgz#bfb10662feed8196a2c62e7c68e17720c274179a"
   integrity sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==
 
-better-auth@^1.7.30:
-  version "1.7.31"
-  resolved "https://registry.yarnpkg.com/better-auth/-/better-auth-1.7.31.tgz#75d68e3a5bf81f1baad9eae26180c0edcb781676"
-  integrity sha512-TfrkmNSNjK+EqOr3yyul66CpYbuNo9mjQdjcZLkbwKugdgWQTX8v39QOpSrL/awmMGgFJ5K8P+qPZumqv8qR6g==
+better-auth@^1.7.31:
+  version "1.7.32"
+  resolved "https://registry.yarnpkg.com/better-auth/-/better-auth-1.7.32.tgz#0f91fdaa91c9eaf17772dd95274da7e568141a42"
+  integrity sha512-Q6hhVIxlKfYshK029peN9xjOes9UNfTaJvMQQW+4cYCbKoIvaFJDWRlWUAEowzJq6E8RclTR0KSIcCCOVedZPg==
   dependencies:
-    "@better-auth/core" "1.7.31"
-    "@better-auth/drizzle-adapter" "1.7.31"
-    "@better-auth/kysely-adapter" "1.7.31"
-    "@better-auth/memory-adapter" "1.7.31"
-    "@better-auth/mongo-adapter" "1.7.31"
-    "@better-auth/prisma-adapter" "1.7.31"
-    "@better-auth/telemetry" "1.7.31"
+    "@better-auth/core" "1.7.32"
+    "@better-auth/drizzle-adapter" "1.7.32"
+    "@better-auth/kysely-adapter" "1.7.32"
+    "@better-auth/memory-adapter" "1.7.32"
+    "@better-auth/mongo-adapter" "1.7.32"
+    "@better-auth/prisma-adapter" "1.7.32"
+    "@better-auth/telemetry" "1.7.32"
     "@better-auth/utils" "0.5.3"
     "@better-fetch/fetch" "1.3.3"
     "@noble/ciphers" "^2.2.0"
@@ -4278,10 +4278,10 @@ node-exports-info@^1.6.0:
     object.entries "^1.1.9"
     semver "^6.3.1"
 
-nodemailer@^10.6.7:
-  version "10.6.8"
-  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-10.6.8.tgz#5f6f44b9ebd55496126bd82fa7ad4f4e912eb92e"
-  integrity sha512-Z4WeCSM29G73P3h4ootS2M78AmFIqj5Th4mPT4oiJCZQr+UARQjS41qrqVGvdnt6roD341TXliqT0tuqD1Gg1A==
+nodemailer@^10.6.8:
+  version "10.6.11"
+  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-10.6.11.tgz#fc8359bff92d4c362ace09b5379842626d5d4eca"
+  integrity sha512-Y5u2wkYQx/PmCG7UdN35eBSbp6SZV4fk59TRmgSWtqDFgoSZyOJI1tbCeCmyTUQGq/tmlS4Wl2an/reKg/g71Q==
 
 object-assign@^4.1.1:
   version "4.1.1"
@@ -4759,7 +4759,7 @@ react-dom@19.3.1:
   dependencies:
     scheduler "^0.28.0"
 
-react-hook-form@^7.93.0:
+react-hook-form@^7.94.0:
   version "7.94.0"
   resolved "https://registry.yarnpkg.com/react-hook-form/-/react-hook-form-7.94.0.tgz#359f3ab3f6b5fc63e29dddc14489b243abce8f2c"
   integrity sha512-ebG11u+E3Lu652Gvm5aoX6UjUnbXttjXfdUWMPYnrw8qzEnYHvicgruSyX0ITOxhKABm6Mzaswbe568ZUzDvEA==
